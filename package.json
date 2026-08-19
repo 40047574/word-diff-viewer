@@ -1,0 +1,16 @@
+{
+  "name": "word-diff-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Word-level diff viewer for two short text files.",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/tokenize.ts && node --experimental-strip-types --check src/diff.ts && node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check tests/wdiff.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  },
+  "author": "Ethan Graham",
+  "license": "MIT"
+}
